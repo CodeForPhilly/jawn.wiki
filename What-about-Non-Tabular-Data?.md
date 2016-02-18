@@ -1,0 +1,13 @@
+### Question: 
+> Is there work underway to do this same thing for other non-binary data serializations? Tabular data is great for a lot of stuff that I'd stuff in a dataframe, but I'd also be interested in the same for textual data, json, xml, and even well-defined binary (or binary-ish) data representations (think Pickle or the emerging Parquet / Arrow work from Apache)...
+
+> Or is the thinking that all of these can boil down to tabular / columnar data if you take the time to apply RDBMs strategies?
+
+### Answer:
+The [main dat project](http://github.com/maxogden/dat) is focused on version control for directories of files, so as a baseline if it fits in a file you can track & sync it with dat.
+
+In the case of more structured data in formats like XML, JSON and RDF, if you want "object-level" or "row-level" change tracking.  The best approach would be to break those data down into related tables of rows & columns - as you say, take the time to boil them down to tabular/columnar data and apply strategies reminiscent of an RDBMS.  To support this, the dat beta allowed you to have multiple 'datasets' (aka. tables) in a single dat repository.  Jawn will support this too (see [Issue #14](https://github.com/CfABrigadePhiladelphia/jawn/issues/14)).
+
+Note, however, that unlike a SQL database, you would not need to worry about things like denormalizing data. Also, unlike a triplestore, dat/jawn is not aware of the relationships between content. It does not have a notion of a 'foreign key' -- that is entirely up to you. We are just providing a stable way to track changes to the data over time and to sync those changes across participating hosts.
+
+With textual data, there might be advantages to using git rather than dat, since version control of text files is the main thing git was created for. Alternatively, someone could write a dat module that tracks text files line-by-line like git rather than doing hyperdrive's default of tracking changes in ~20kb chunks.
