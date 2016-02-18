@@ -1,4 +1,4 @@
-# Technical Goals
+## Technical Goals
 
 Ultimately we hope to integrate with [dat](https://github.com/maxogden/dat).
 
@@ -13,7 +13,7 @@ Jawn relies on [hypercore](https://github.com/mafintosh/hypercore) to handle the
 
 This is where jawn connects with the current work of the dat team, who created hypercore and are using it to do the same things with directories of files. For more technical info about hypercore, see the [Hypercore Spec](https://github.com/mafintosh/hyperdrive/blob/master/SPECIFICATION.md)
 
-# Background
+## Background
 
 In early 2015 the [dat team](http://dat-data.com) released a beta version of dat that included most of the functionality that we want to include in the first release of jawn. That dat beta allowed you to import tabular data, which is rows & columns like you find in CSV (Comma Separated Values) or TSV (Tab Separated Values) files. 
 
