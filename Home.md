@@ -1,6 +1,6 @@
 # dat jawn wiki
 
-[Technical Background and Reference Code Bases](https://github.com/CfABrigadePhiladelphia/jawn/wiki/Technical-Background-and-Reference-Code-Bases)
+For detailed info about the technologies we're using, read the [Technical Background and Reference Code Bases](https://github.com/CfABrigadePhiladelphia/jawn/wiki/Technical-Background-and-Reference-Code-Bases)
 
 ## FAQ
 
