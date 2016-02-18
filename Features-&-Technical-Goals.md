@@ -1,5 +1,3 @@
-## Features & Technical Goals
-
 Ultimately we hope to integrate with [dat](https://github.com/maxogden/dat)
 Jawn relies on [hypercore](https://github.com/mafintosh/hypercore) to handle the core functions around creating merkle chains. For more technical info about hypercore, see the [Hypercore Spec](https://github.com/mafintosh/hyperdrive/blob/master/SPECIFICATION.md)
 
