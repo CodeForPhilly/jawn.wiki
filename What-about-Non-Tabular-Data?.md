@@ -4,9 +4,12 @@
 > Or is the thinking that all of these can boil down to tabular / columnar data if you take the time to apply RDBMs strategies?
 
 ### Answer:
-Between jawn and the main dat project, we've got you covered. 
 
-While jawn is focused on tabular data, the [main dat project](http://github.com/maxogden/dat) is focused on version control for arbitrary directories of files. It uses [hyperdrive](http://github.com/mafintosh/hyperdrive) to do that.  Jawn and hyperdrive are like siblings. They are two different ways to break your data into 'blocks' and write them into [hypercore](http://github.com/mafintosh/hypercore).  **Jawn is just for tabular data** and it represents each row as a block, allowing you to track row-by-row changes. By contrast, hyperdrive is for any type of files.  **You can put any type of file, including tabular data, into hyperdrive.** and it will track changes to those files in ~20kb chunks. The choice between jawn and hypercore depends on whether you have tabular data and want to track row-by-row changes. With jawn the vocabulary of changes will match the kind of changes that happen in tabular data.  With hyperdrive, the vocabulary of changes is more generic.
+Between jawn and the main dat project, we've got you covered. For now, we are treating tabular data as a special use case. If you're not interested in the particulars of tabular data and tracking row-by-row changes, you don't need jawn and should go to the [main dat project](http://github.com/maxogden/dat).
+
+The [main dat project](http://github.com/maxogden/dat) is focused on version control for arbitrary directories of files. It uses [hyperdrive](http://github.com/mafintosh/hyperdrive) to do that.  Jawn is a sibling to hyperdrive, one that is specifically for tabular data. The choice between jawn and hypercore depends on whether you have tabular data and want to track row-by-row changes. With jawn the vocabulary of changes will match the kind of changes that happen in tabular data.  With hyperdrive, the vocabulary of changes is more generic.  
+
+Jawn and hyperdrive are two different ways to break your data into 'blocks' and write them into [hypercore](http://github.com/mafintosh/hypercore).  Jawn is just for tabular data and represents each row as a block, allowing you to track row-by-row changes. By contrast, hyperdrive is for any type of files (including tabular data). Hyperdrive tracks changes to those files in ~20kb chunks, so it's able to track any type of changes to any type of file but it does not know anything about the nature of the changes. 
 
 Because jawn and hyperdrive are both writing the data into hypercore, there are many opportunities to use these two modules together down the road but for now we're treating tabular data as its own specialized case.
 
