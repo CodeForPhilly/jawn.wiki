@@ -32,7 +32,10 @@ If you want detailed information about our initial design discussions for jawn a
 
 # Reference Code Bases
 
-In late 2015, the dat team rebooted their code base, setting aside [dat-core](https://github.com/maxogden/dat-core) building on [hypercore](https://github.com/mafintosh/hypercore) and [hyperdrive](https://github.com/mafintosh/hyperdrive) instead of building on [dat-core](https://github.com/maxogden/dat-core).  For our purposes, that old code from early 2015 is a useful reference.
+In late 2015, the dat team rebooted their code base, setting aside [dat-core](https://github.com/maxogden/dat-core). Instead of build in dat-core, they created [hypercore](https://github.com/mafintosh/hypercore) and [hyperdrive](https://github.com/mafintosh/hyperdrive).  For our purposes, that old code from early 2015 is a useful reference.
 
 * [clone of the 2015 dat beta](https://github.com/flyingzumwalt/dat-2015-beta)
 * [dat-core](https://github.com/maxogden/dat-core)
+* The current version of [dat](https://github.com/maxogden/dat)
+* The current version of [hypercore](https://github.com/mafintosh/hypercore)
+* The current version of [hyperdrive](https://github.com/mafintosh/hyperdrive)
