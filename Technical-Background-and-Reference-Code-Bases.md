@@ -1,6 +1,6 @@
 ## Technical Goals
 
-Ultimately we hope to integrate with [dat](https://github.com/maxogden/dat).
+Ultimately we hope to integrate with [dat](https://github.com/maxogden/dat). There are a few different ways that could happen. For now, we're just focusing on implementing our key features.
 
 The key features for jawn are to:
   * **manage and track change history** in tabular data
@@ -35,7 +35,7 @@ If you want detailed information about our initial design discussions for jawn a
 In late 2015, the dat team rebooted their code base, setting aside [dat-core](https://github.com/maxogden/dat-core). Instead of build in dat-core, they created [hypercore](https://github.com/mafintosh/hypercore) and [hyperdrive](https://github.com/mafintosh/hyperdrive).  For our purposes, that old code from early 2015 is a useful reference.
 
 * [clone of the 2015 dat beta](https://github.com/flyingzumwalt/dat-2015-beta)
-* [dat-core](https://github.com/maxogden/dat-core)
+* [dat-core](https://github.com/maxogden/dat-core), which was used by the dat beta
 * The current version of [dat](https://github.com/maxogden/dat)
 * The current version of [hypercore](https://github.com/mafintosh/hypercore)
 * The current version of [hyperdrive](https://github.com/mafintosh/hyperdrive)
