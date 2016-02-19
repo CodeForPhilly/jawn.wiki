@@ -6,7 +6,7 @@ The main project page is hosted on the [Code for Philly website](https://codefor
 
 ## FAQ
 
-* [What about Non Tabular Data?](https://github.com/CfABrigadePhiladelphia/jawn/wiki/What-about-Non-Tabular-Data%3F)
+* [What about Non Tabular Data?](https://github.com/CfABrigadePhiladelphia/jawn/wiki/What-about-Non-Tabular-Data)
 
 For detailed info about the technologies we're using, read the [Technical Background and Reference Code Bases](https://github.com/CfABrigadePhiladelphia/jawn/wiki/Technical-Background-and-Reference-Code-Bases)
 
