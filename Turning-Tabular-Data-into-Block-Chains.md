@@ -22,8 +22,6 @@ If we convert each row into JSON and add each row as a block in a hypercore feed
 The feed itself also gets a hash, say `9cb5a83`, so feed `9cb5a83` contains a block chain that looks like this:
 
 ```
-    9cb5a83
-     /
  6aa7c09
     |
  a509f60a
@@ -31,6 +29,8 @@ The feed itself also gets a hash, say `9cb5a83`, so feed `9cb5a83` contains a bl
  0db6ef7
     |
  c3e75b0 
+       \
+       9cb5a83 (the feed id)
 ```
 
 ## Adding More Rows
