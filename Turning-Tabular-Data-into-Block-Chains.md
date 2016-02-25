@@ -9,7 +9,7 @@ Imagine we have data like this:
 | Server-side (“backend”) Web Development | 4 | 4 | 2 |   
 | Using Git to track changes and share code (add, commit, push, pull) | 2 | 5 | 3 | 
 
-If we convert each row into JSON and add each row as a block in a hypercore feed, we get a feed whose content looks like this:
+If we convert each row into JSON and add each row as a block in a hypercore feed, we get a feed whose content looks like this (each row is a 'block', which has both a value and a cryptographic hash that uniquely identifies that value):
 
 
 | Hash | Value |
