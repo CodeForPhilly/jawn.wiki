@@ -25,7 +25,7 @@ _Note that in order to accommodate commas within the values of the "Type of Expe
 
 ## JSON
 
-JSON gives us a bit more structure.  
+JSON gives us a bit more structure. A JSON object is a set of _properties_ and _values_. Properties and values in a JSON object is an example of the more general pattern of key/value pairs. This concept of keys and values is an important concept when you're creating, manipulating, or exchanging data.
 
 JSON (one object per row):
 
