@@ -1,6 +1,6 @@
 ## Converting Tabular Data to JSON in Block Chains (Hypercore feeds)
 
-Imagine we have data like this:
+Imagine we have data like this from a survey of workshop participants:
 
 | Type of Experience | Little or No Experience | Some Experience | Very Familiar |
 | ------------- | ------------- | ------------- | ------------- |
