@@ -1,0 +1,31 @@
+## Converting Tabular Data to JSON in Block Chains (Hypercore feeds)
+
+Imagine we have data like this:
+
+| Type of Experience | Little or No Experience | Some Experience | Very Familiar |
+| ------------- | ------------- | ------------- | ------------- |
+| Writing software in any programming language | 1 | 5 | 4 |  
+| Frontend Web Development | 4 | 3 | 3 |   
+| Server-side (“backend”) Web Development | 4 | 4 | 2 |   
+| Using Git to track changes and share code (add, commit, push, pull) | 2 | 5 | 3 | 
+
+If we convert each row into a block and add them all to a feed, we get a "chain" that looks like this:
+
+
+| Hash | Value |
+| ---- | ----- |
+| `6aa7c09` | `{"Type of Experience":"Writing software in any programming language","Little/No Experience":1,"Some Experience":5,"Very Familiar":4}` |  
+| `a509f60a` | `{"Type of Experience":"Frontend Web Development","Little/No Experience":4,"Some Experience":3,"Very Familiar":3}` |
+| `0db6ef7` | `{"Type of Experience":"Server-side (\“backend\”) Web Development","Little/No Experience":4,"Some Experience":4,"Very Familiar":2}` |
+| `c3e75b0` | `{"Type of Experience":"Using Git to track changes and share code (add, commit, push, pull)","Little/No Experience":2,"Some Experience":5,"Very Familiar":3}` |
+```
+
+The feed itself also gets a hash, say `9cb5a83`, so feed `9cb5a83` contains a block chain that looks like this:
+
+`6aa7c09`
+    |
+`a509f60a`
+    |
+`0db6ef7`
+    |
+`c3e75b0`
