@@ -46,7 +46,7 @@ One JSON object (with line breaks for readability):
 }
 ```
 
-### Headings as Properties in JSON
+### Side topic: Headings as Properties in JSON
 
 Note that the headings from the top of our table are repeated within every JSON object. One drawback of this is that it requires us to update _all of the objects_ whenever we change one of the headings.  One option for avoiding this, which has both strengths and drawbacks, would be to store the headings separately.  For example, you could use column numbers or simply generate a unique identifier for each property/heading.
 
