@@ -37,6 +37,25 @@ The feed itself also gets a hash, say `9cb5a83`, so feed `9cb5a83` contains a bl
 
 Adding rows is relatively simple.  We simply open a new feed based on the original `9cb5a83` feed and then append new blocks.  When we're done, our new feed gets its own identifier.  Now we have two feeds, which are roughly equivalent to git commits - they each represent a historical checkpoint when changes were applied to the data.
 
+```
+ 6aa7c09
+    |
+ a509f60a
+    |
+ 0db6ef7
+    |
+ c3e75b0 
+       \
+       9cb5a83 (the original feed id)
+       /
+ 35844d9
+    |
+ 8e198a1
+    |
+ d2fe4ed
+       \
+       ee55467 (the new feed id)
+```
 ## Updating and Deleting Rows
 
 What about updating the values of an existing row, or deleting an existing row?  How do we represent that in a feed?
