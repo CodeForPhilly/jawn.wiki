@@ -9,7 +9,7 @@ Imagine we have data like this from a survey of workshop participants:
 | Server-side (“backend”) Web Development | 4 | 4 | 2 |   
 | Using Git to track changes and share code (add, commit, push, pull) | 2 | 5 | 3 | 
 
-If we convert each row into JSON and add each row as a block in a hypercore feed, we get a feed whose content looks like this (each row is a 'block', which has both a value and a cryptographic hash that uniquely identifies that value):
+If we convert each row into JSON and add each row as a block in a hypercore feed, we get a feed whose content looks like this: (_Each `block` has both a value and a cryptographic hash that is calculated based on the value. These hashes allow us to validate the content of each block.  It also allows us to optimize the process of replicating data across the network_(
 
 
 | Hash | Value |
