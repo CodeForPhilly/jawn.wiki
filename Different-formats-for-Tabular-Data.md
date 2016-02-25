@@ -76,8 +76,8 @@ Both of these approaches would require you to store the headings somewhere, so y
 ```json
 [
   {"property id":"87e9bd6", "label":"Type of Experience"},
-  {"property id":"b282c1f", "label":"Little/No Experience",
-  {"property id":"35844d9", "label":"Some Experience",
-  {"property id":"9cb5a83", "label":"Very Familiar"
+  {"property id":"b282c1f", "label":"Little/No Experience"},
+  {"property id":"35844d9", "label":"Some Experience"},
+  {"property id":"9cb5a83", "label":"Very Familiar"}
 ]
 ```
