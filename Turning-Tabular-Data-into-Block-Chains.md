@@ -9,7 +9,7 @@ Imagine we have data like this:
 | Server-side (“backend”) Web Development | 4 | 4 | 2 |   
 | Using Git to track changes and share code (add, commit, push, pull) | 2 | 5 | 3 | 
 
-If we convert each row into a block and add them all to a feed, we get a "chain" that looks like this:
+If we convert each row into JSON and add each row as a block in a hypercore feed, we get a feed whose content looks like this:
 
 
 | Hash | Value |
@@ -21,13 +21,17 @@ If we convert each row into a block and add them all to a feed, we get a "chain"
 
 The feed itself also gets a hash, say `9cb5a83`, so feed `9cb5a83` contains a block chain that looks like this:
 
-`6aa7c09`
+```
+    9cb5a83
+     /
+ 6aa7c09
     |
-`a509f60a`
+ a509f60a
     |
-`0db6ef7`
+ 0db6ef7
     |
-`c3e75b0`
+ c3e75b0 
+```
 
 ## Adding Rows
 
